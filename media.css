@@ -1,0 +1,33 @@
+@media screen and (max-width: 600px){
+    main{/*main מגדיר שיהיה על כל הרוחב */
+        grid-column: 1/4;
+    }
+
+    .big-link,  .big-link:nth-child(2){/*מעביר את הסמל לפי עמודות תצריך אותו במיןחד כי מוגדר בו משהו מיוחד רק לו שדורס את ההגדרה הרגילה */
+      flex-direction:column ;
+    }
+    section{/*מעביר שהסמלים יהיו בפלקס כדי שיהיו כמו שורות ולא כמו טבלה*/
+        display: flex;
+        grid-column: 1/4;
+    }
+    section#right{/*מעביר שהסמלים הימינים יהיו בשורה הרבעית בעמודה מסוימת*/
+    grid-row: 4;
+    grid-column: 1/4;
+    }
+    section#left{/*מעביר שהסמלים השמאליים יהיו בשורה החמישית בעמודה מסוימת*/
+        grid-row: 5;
+        grid-column: 1/4;
+    }
+    footer{/*מעביר שיהיה בשורה השישית*/
+        grid-row: 6;
+    }
+    nav ul{
+       flex-direction: column;
+    }
+    #t{
+        width: 350px;
+    }
+    #z{
+        width: 450px;
+    }
+}
