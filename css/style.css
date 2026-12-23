@@ -8,7 +8,7 @@ body{
     font-family: Tahoma;
     margin: 0;
 }
-#r{
+.site-title{
     color: aliceblue;
 }
 #big-container{
@@ -62,7 +62,7 @@ nav ul li{
     text-align: center;
     background-color: rgb(238, 223, 159);
 }
-.u ul li{
+.features ul li{
     flex-grow: 1;
     flex-basis: 0;
     text-align: center;
@@ -117,14 +117,14 @@ main{
     flex-basis: 0;
 }
 
-#big-link2{flex-direction: row-reverse;
+.big-link.reverse{flex-direction: row-reverse;
 
 }
-.big-link1 figure img{
+.hero figure img{
     width: 100% ;
    
 }
-.u{
+.features{
     color: rgb(255, 255, 255);
     background-color:rgb(158, 94, 42) ;
     text-align: center;
@@ -158,7 +158,7 @@ width:200px;
 height: 50px;
 
 }
-    div#fixed1 {
+    .side-link-home {
         position: fixed;
         bottom: 400px;
         left: 0px;
@@ -168,7 +168,7 @@ height: 50px;
         height: 100px;
         width: 150px;
     }
-    div#fixed2 {
+    .side-link-about {
         position: fixed;
         bottom: 250px;
         left: 0px;
@@ -178,7 +178,7 @@ height: 50px;
         height: 100px;
         width: 150px;
     }
-    div#fixed3 {
+    .side-link-contact {
         position: fixed;
         bottom: 100px;
         left: 0px;
@@ -188,44 +188,44 @@ height: 50px;
         height: 100px;
         width: 150px;
     }
-    #y:hover{
+    .side-link-icon:hover{
         transform: scale(1.2,1.2); 
     }
-    #s{
+    .text-brown{
      color: rgb(109, 69, 41);
 }
-#w{
+.feature-icon{
     height: 150px;
     align-items: center;
 }
-#q{
+.footer-icon{
     width: 40px;
     height: 40px;
     align-items: center;
 }
-#qq{
+.footer-content{
     display: flex;
     align-items: center;
     text-align: center; 
    margin-right:40%;
    margin-left:40%;
 }
-.b:hover{ 
+.book-card:hover{ 
     transform: scale(1.2,1.1);        
      }
-#t{
+.big-link .about-image{
          width: 700px;
        
      }
-#z{
+.home-contact-image{
         width: 700px;
       
     }
-      #y{
+      .side-link-icon{
           height: 70px;
           width:120px;
       }
-      #w:hover{
+      .feature-icon:hover{
         height: 150px;
         align-items: center;
         animation-name: loop-rotate;
@@ -241,7 +241,7 @@ height: 50px;
          transform: rotate(360deg);
         }
     }
-    #e{
+    .contact-image{
         width: 300px;
         height: 300px;
        
