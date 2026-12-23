@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <rect width="200" height="300" rx="6" fill="#4f6d6a" style="color:#4f6d6a" />
+  <rect x="186" width="14" height="300" fill="#000000" opacity="0.18" />
+  <g stroke="#efe6cf" stroke-width="2" opacity="0.6"><path d="M20 280 L80 180 M50 290 L110 190 M80 295 L140 195 M110 298 L170 198" /></g>
+  <g font-family="David, 'Times New Roman', serif" text-anchor="middle" direction="rtl">
+    <text x="94" y="76.2" font-size="32" font-weight="bold" fill="#ffffff">אנשים</text>
+    <text x="94" y="116.2" font-size="32" font-weight="bold" fill="#ffffff">משתנים 3</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <!-- Toddler book: pastel lavender, moon, stars, soft cloud -->
+  <rect width="200" height="300" rx="14" fill="#b8a9e0" />
+  <rect x="186" width="14" height="300" rx="6" fill="#000000" opacity="0.1" />
+  <!-- Moon (crescent) -->
+  <circle cx="130" cy="80" r="34" fill="#fff3b0" />
+  <circle cx="145" cy="70" r="30" fill="#b8a9e0" />
+  <g fill="#ffffff">
+    <circle cx="50" cy="50" r="4" />
+    <circle cx="80" cy="110" r="3" />
+    <circle cx="160" cy="150" r="4" />
+    <circle cx="40" cy="140" r="3" />
+  </g>
+  <!-- Cloud -->
+  <path d="M40 250 a22 22 0 0 1 30 -26 a28 28 0 0 1 52 0 a22 22 0 0 1 30 26 Z" fill="#ffffff" />
+  <g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl" fill="#4b3f7a">
+    <text x="94" y="185" font-size="26" font-weight="bold">הגיע הזמן</text>
+    <text x="94" y="216" font-size="26" font-weight="bold">לישון</text>
+  </g>
+</svg>

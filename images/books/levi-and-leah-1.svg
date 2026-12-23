@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <rect width="200" height="300" rx="6" fill="#4fb3a5" />
+  <rect x="186" width="14" height="300" fill="#000000" opacity="0.12" />
+  <g fill="#ffffff" opacity="0.7"><circle cx="50" cy="230" r="18" /><circle cx="95" cy="255" r="12" /><circle cx="135" cy="215" r="22" /><circle cx="150" cy="265" r="8" /></g>
+  <rect x="18" y="30" width="152" height="140" rx="14" fill="#ffffff" opacity="0.92" />
+  <g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="94" y="82.9" font-size="19" font-weight="bold" fill="#1d3557">לוי ולאה 1</text>
+    <text x="94" y="106.6" font-size="19" font-weight="bold" fill="#1d3557">מסע</text>
+    <text x="94" y="130.4" font-size="19" font-weight="bold" fill="#1d3557">ללנינגרד</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <rect width="200" height="300" rx="14" fill="#b8a9e0" />
+  <rect x="186" width="14" height="300" rx="6" fill="#000000" opacity="0.08" />
+  <path d="M40 262 a22 22 0 0 1 30 -26 a28 28 0 0 1 52 0 a22 22 0 0 1 30 26 Z" fill="#ffffff" />
+  <g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="94" y="113.1" font-size="25" font-weight="bold" fill="#4b3f7a">פונץ קונה</text>
+    <text x="94" y="144.4" font-size="25" font-weight="bold" fill="#4b3f7a">חיוך</text>
+  </g>
+</svg>

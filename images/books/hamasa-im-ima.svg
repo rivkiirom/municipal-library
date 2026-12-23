@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <!-- Adult book: dusty blue, winding road -->
+  <rect width="200" height="300" rx="6" fill="#5b7083" />
+  <rect x="186" width="14" height="300" fill="#000000" opacity="0.18" />
+  <path d="M40 300 C70 250 130 240 100 200 C75 168 120 150 140 135" fill="none" stroke="#e8dcc0" stroke-width="10" stroke-linecap="round" opacity="0.85" />
+  <circle cx="150" cy="70" r="16" fill="#f2c879" />
+  <g font-family="David, 'Times New Roman', serif" text-anchor="middle" direction="rtl" fill="#ffffff">
+    <text x="94" y="58" font-size="28" font-weight="bold">המסע</text>
+    <text x="94" y="90" font-size="24">עם אמא</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <!-- Holy book: burgundy leather, gold frame, ribbon bookmarks -->
+  <rect width="200" height="300" rx="6" fill="#6b1f2a" />
+  <rect x="186" width="14" height="300" fill="#000000" opacity="0.2" />
+  <rect x="14" y="14" width="160" height="272" rx="4" fill="none" stroke="#d9b45a" stroke-width="3" />
+  <rect x="22" y="22" width="144" height="256" rx="3" fill="none" stroke="#d9b45a" stroke-width="1" />
+  <g fill="#d9b45a" font-family="David, 'Times New Roman', serif" text-anchor="middle" direction="rtl">
+    <text x="94" y="145" font-size="46" font-weight="bold">תנ״ך</text>
+    <text x="94" y="185" font-size="18">עם סימניות</text>
+  </g>
+  <g fill="none" stroke="#d9b45a" stroke-width="1.5">
+    <path d="M54 90 H134" />
+    <path d="M54 210 H134" />
+  </g>
+  <!-- Ribbon bookmarks hanging below the book -->
+  <path d="M60 286 V300 L64 296 L68 300 V286 Z" fill="#d9b45a" />
+  <path d="M76 286 V300 L80 296 L84 300 V286 Z" fill="#2e6fa3" />
+  <path d="M92 286 V300 L96 296 L100 300 V286 Z" fill="#3b8a4a" />
+</svg>

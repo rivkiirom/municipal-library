@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <!-- Kids book: sky, sun, waves, lifebuoy -->
+  <rect width="200" height="300" rx="6" fill="#7cc6ec" />
+  <rect x="186" width="14" height="300" fill="#000000" opacity="0.12" />
+  <circle cx="40" cy="45" r="20" fill="#ffd23f" />
+  <path d="M0 200 Q25 185 50 200 T100 200 T150 200 T200 200 V300 H0 Z" fill="#2f7fbf" />
+  <path d="M0 225 Q25 210 50 225 T100 225 T150 225 T200 225" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.8" />
+  <!-- Lifebuoy -->
+  <circle cx="140" cy="200" r="24" fill="none" stroke="#ffffff" stroke-width="14" />
+  <circle cx="140" cy="200" r="24" fill="none" stroke="#e2483d" stroke-width="14" stroke-dasharray="18.85 18.85" />
+  <g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="104" y="100" font-size="40" font-weight="bold" fill="#e2483d" stroke="#ffffff" stroke-width="1.5">אלי</text>
+    <text x="94" y="140" font-size="22" font-weight="bold" fill="#1d3557">זהירות ים</text>
+  </g>
+</svg>

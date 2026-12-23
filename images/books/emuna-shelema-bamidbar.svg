@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <rect width="200" height="300" rx="6" fill="#1f3a5f" />
+  <rect x="186" width="14" height="300" fill="#000000" opacity="0.2" />
+  <rect x="14" y="14" width="160" height="272" rx="4" fill="none" stroke="#d9b45a" stroke-width="3" />
+  <rect x="22" y="22" width="144" height="256" rx="3" fill="none" stroke="#d9b45a" stroke-width="1" />
+  <g fill="#d9b45a"><path d="M94 62 l8 10 -8 10 -8 -10z" /><path d="M94 208 l8 10 -8 10 -8 -10z" /></g><g stroke="#d9b45a" stroke-width="1.5"><path d="M50 72 H80 M108 72 H138 M50 218 H80 M108 218 H138" /></g>
+  <g font-family="David, 'Times New Roman', serif" text-anchor="middle" direction="rtl">
+    <text x="94" y="119.8" font-size="28" font-weight="bold" fill="#d9b45a">אמונה</text>
+    <text x="94" y="154.8" font-size="28" font-weight="bold" fill="#d9b45a">שלמה</text>
+    <text x="94" y="189.8" font-size="28" font-weight="bold" fill="#d9b45a">במדבר</text>
+  </g>
+</svg>

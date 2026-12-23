@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <!-- Kids comic: orange, speech bubble, volume 2 -->
+  <rect width="200" height="300" rx="6" fill="#f08a3c" />
+  <rect x="186" width="14" height="300" fill="#000000" opacity="0.15" />
+  <path d="M20 40 H168 V140 H80 L58 165 L62 140 H20 Z" fill="#ffffff" stroke="#222222" stroke-width="3" stroke-linejoin="round" />
+  <g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl" fill="#222222">
+    <text x="94" y="85" font-size="26" font-weight="bold">האידשע</text>
+    <text x="94" y="122" font-size="26" font-weight="bold">קאפ</text>
+  </g>
+  <circle cx="125" cy="215" r="34" fill="#2e6fa3" stroke="#222222" stroke-width="3" />
+  <text x="125" y="230" font-family="Tahoma, Arial, sans-serif" font-size="42" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+</svg>

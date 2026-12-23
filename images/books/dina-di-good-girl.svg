@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300" viewBox="0 0 200 300">
+  <rect width="200" height="300" rx="6" fill="#f08a3c" />
+  <rect x="186" width="14" height="300" fill="#000000" opacity="0.12" />
+  <circle cx="140" cy="225" r="26" fill="#ffd23f" stroke="#ffffff" stroke-width="3" /><g stroke="#ffffff" stroke-width="3" stroke-linecap="round"><path d="M140 185 V192 M140 258 V265 M100 225 H107 M173 225 H180 M112 197 L117 202 M163 248 L168 253" /></g>
+  <rect x="18" y="30" width="152" height="140" rx="14" fill="#ffffff" opacity="0.92" />
+  <g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl">
+    <text x="94" y="94.2" font-size="21" font-weight="bold" fill="#1d3557">דינה די</text>
+    <text x="94" y="120.5" font-size="21" font-weight="bold" fill="#1d3557">ילדה טובה</text>
+  </g>
+</svg>
