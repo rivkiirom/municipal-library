@@ -99,7 +99,8 @@ nav ul.drop-content{
 .drop{
     position: relative;
 }
-.drop:hover .drop-content{
+.drop:hover .drop-content,
+.drop:focus-within .drop-content{
     display: block;
 }
 
@@ -202,31 +203,23 @@ footer{
      }
 .big-link .about-image{
          width: 700px;
-       
+         max-width: 100%;
+         height: auto;
      }
 .home-contact-image{
         width: 700px;
-      
+        max-width: 100%;
+        height: auto;
     }
       .side-link-icon{
           height: 70px;
           width:120px;
       }
+      .feature-icon{
+        transition: transform 0.3s;
+    }
       .feature-icon:hover{
-        height: 150px;
-        align-items: center;
-        animation-name: loop-rotate;
-        animation-duration: 0.7s; ;
-        animation-iteration-count: infinite;
-        animation-timing-function: linear;
-    }   
-    @keyframes loop-rotate{
-        from{
-           transform: rotate(0deg);
-        }
-        to{
-         transform: rotate(360deg);
-        }
+        transform: scale(1.1);
     }
     .contact-image{
         width: 300px;

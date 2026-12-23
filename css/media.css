@@ -19,4 +19,7 @@
     .home-contact-image{
         width: 450px;
     }
+    .side-link{/*בטלפון הכפתורים מכסים את התוכן, והקישורים כבר נמצאים בתפריט*/
+        display: none;
+    }
 }
