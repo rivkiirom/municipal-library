@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- Contact: a stack of colorful books with a ringing desk phone and a cup of tea -->
+  <style>
+    .stack { animation: sway 4s ease-in-out infinite; }
+    .phone { transform-box: fill-box; transform-origin: center bottom; animation: ring 3s ease-in-out infinite; }
+    .steam { animation: steam 2.5s ease-in-out infinite; }
+    .steam2 { animation-delay: 1.2s; }
+    @keyframes sway { 0%, 100% { transform: translateX(-2px); } 50% { transform: translateX(2px); } }
+    @keyframes ring {
+      0%, 60%, 100% { transform: rotate(0deg); }
+      64% { transform: rotate(-5deg); } 68% { transform: rotate(5deg); }
+      72% { transform: rotate(-5deg); } 76% { transform: rotate(5deg); }
+      80% { transform: rotate(-3deg); } 84% { transform: rotate(0deg); }
+    }
+    @keyframes steam {
+      0% { transform: translateY(6px); opacity: 0; }
+      40% { opacity: 0.7; }
+      100% { transform: translateY(-10px); opacity: 0; }
+    }
+  </style>
+
+  <circle cx="150" cy="150" r="140" fill="#eedf9f" />
+  <rect x="40" y="240" width="220" height="8" rx="4" fill="#c9b79a" />
+
+  <g class="stack">
+    <!-- Books, lying flat (bottom to top) -->
+    <rect x="58" y="208" width="168" height="32" rx="4" fill="#1f3a5f" />
+    <rect x="210" y="212" width="12" height="24" fill="#fbf8f2" />
+    <rect x="74" y="218" width="40" height="4" fill="#d9b45a" />
+
+    <rect x="70" y="180" width="150" height="28" rx="4" fill="#e2683d" />
+    <rect x="204" y="184" width="12" height="20" fill="#fbf8f2" />
+    <rect x="84" y="190" width="56" height="4" fill="#ffffff" opacity="0.7" />
+
+    <rect x="62" y="154" width="156" height="26" rx="4" fill="#6cbf6a" />
+    <rect x="202" y="158" width="12" height="18" fill="#fbf8f2" />
+    <rect x="76" y="164" width="30" height="4" fill="#ffffff" opacity="0.7" />
+
+    <rect x="80" y="130" width="130" height="24" rx="4" fill="#f6c343" />
+    <rect x="194" y="134" width="12" height="16" fill="#fbf8f2" />
+    <rect x="94" y="139" width="44" height="4" fill="#9e5e22" opacity="0.6" />
+
+    <!-- Old desk phone on top -->
+    <g class="phone">
+      <path d="M102 130 L114 98 H176 L188 130 Z" fill="#49300a" />
+      <circle cx="145" cy="114" r="11" fill="#eedf9f" />
+      <circle cx="145" cy="114" r="4" fill="#49300a" />
+      <path d="M100 92 C100 72 190 72 190 92 L178 96 C176 86 114 86 112 96 Z" fill="#9e5e22" stroke="#49300a" stroke-width="2" />
+      <rect x="96" y="88" width="22" height="12" rx="5" fill="#9e5e22" stroke="#49300a" stroke-width="2" />
+      <rect x="172" y="88" width="22" height="12" rx="5" fill="#9e5e22" stroke="#49300a" stroke-width="2" />
+    </g>
+  </g>
+
+  <!-- Cup with steam -->
+  <path d="M232 210 H262 L258 240 H236 Z" fill="#4fb3a5" />
+  <path d="M262 216 C272 216 272 230 260 230" fill="none" stroke="#4fb3a5" stroke-width="4" />
+  <g fill="none" stroke="#9e5e22" stroke-width="2.5" stroke-linecap="round">
+    <path class="steam" d="M240 202 C236 194 244 190 240 182" />
+    <path class="steam steam2" d="M252 202 C248 194 256 190 252 182" />
+  </g>
+</svg>

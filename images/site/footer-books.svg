@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Footer: colorful books drop onto a stack one by one, then the loop restarts -->
+  <style>
+    .b1 { animation: drop1 4s ease-out infinite; }
+    .b2 { animation: drop2 4s ease-out infinite; }
+    .b3 { animation: drop3 4s ease-out infinite; }
+    .b4 { animation: drop4 4s ease-out infinite; }
+    @keyframes drop1 { 0%, 5% { transform: translateY(-30px); opacity: 0; } 13%, 85% { transform: translateY(0); opacity: 1; } 95%, 100% { transform: translateY(0); opacity: 0; } }
+    @keyframes drop2 { 0%, 13% { transform: translateY(-30px); opacity: 0; } 21%, 85% { transform: translateY(0); opacity: 1; } 95%, 100% { transform: translateY(0); opacity: 0; } }
+    @keyframes drop3 { 0%, 21% { transform: translateY(-30px); opacity: 0; } 29%, 85% { transform: translateY(0); opacity: 1; } 95%, 100% { transform: translateY(0); opacity: 0; } }
+    @keyframes drop4 { 0%, 29% { transform: translateY(-30px); opacity: 0; } 37%, 85% { transform: translateY(0); opacity: 1; } 95%, 100% { transform: translateY(0); opacity: 0; } }
+  </style>
+  <g class="b1">
+    <rect x="8" y="44" width="48" height="11" rx="2" fill="#e2683d" />
+    <rect x="49" y="46" width="5" height="7" fill="#fbf8f2" />
+  </g>
+  <g class="b2">
+    <rect x="12" y="33" width="42" height="11" rx="2" fill="#6cbf6a" />
+    <rect x="47" y="35" width="5" height="7" fill="#fbf8f2" />
+  </g>
+  <g class="b3">
+    <rect x="10" y="22" width="38" height="11" rx="2" fill="#f6c343" />
+    <rect x="41" y="24" width="5" height="7" fill="#fbf8f2" />
+  </g>
+  <g class="b4">
+    <rect x="14" y="11" width="32" height="11" rx="2" fill="#7cc6ec" />
+    <rect x="39" y="13" width="5" height="7" fill="#fbf8f2" />
+  </g>
+</svg>
