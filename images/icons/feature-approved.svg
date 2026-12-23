@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" height="256" width="256" viewBox="0 0 256 256">
+  <defs>
+    <!-- Cuts the check mark out of the seal, so the background shows through -->
+    <mask id="check-cutout">
+      <rect width="256" height="256" fill="#FFFFFF" />
+      <path d="M109 117 L123 131 L148 103" fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    </mask>
+  </defs>
+  <g fill="#FFFFFF">
+    <!-- Ribbons -->
+    <path d="M104 140 L92 184 L106 177 L114 190 L123 150 Z" />
+    <path d="M152 140 L164 184 L150 177 L142 190 L133 150 Z" />
+    <!-- Seal -->
+    <circle cx="128" cy="116" r="38" mask="url(#check-cutout)" />
+  </g>
+</svg>
