@@ -1,8 +1,8 @@
-// Book search: shows only the books whose title or publisher contains the typed text.
+// Book search: shows only the books whose title contains the typed text.
 
 const searchInput = document.getElementById('search');
 const searchForm = searchInput.closest('form');
-const books = document.querySelectorAll('figure.b');
+const books = document.querySelectorAll('figure.book-card');
 const rows = document.querySelectorAll('main .big-link');
 
 const noResults = document.createElement('p');
@@ -21,7 +21,7 @@ function filterBooks() {
   // Hide a row when all its books are hidden, so no empty gaps remain.
   let visibleRows = 0;
   rows.forEach((row) => {
-    const hasVisibleBook = [...row.querySelectorAll('figure.b')]
+    const hasVisibleBook = [...row.querySelectorAll('figure.book-card')]
       .some((book) => book.style.display !== 'none');
     row.style.display = hasVisibleBook ? '' : 'none';
     if (hasVisibleBook) visibleRows++;
