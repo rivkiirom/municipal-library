@@ -2,6 +2,13 @@
     box-sizing: border-box;
 }
 
+:root{
+    --brown: #9e5e22;
+    --brown-dark: #49300a;
+    --cream: #eedf9f;
+    --text-brown: #6d4529;
+    --shadow: #d6b878;
+}
 
 body{
     direction:rtl;
@@ -19,17 +26,20 @@ body{
 
 header{
     display: flex;/*contaner*/
-    background-color: rgb(158, 94, 34);
+    background-color: var(--brown);
     align-items: center;
     grid-row:1;
     grid-column:1/4;
-    box-shadow: 0px 2px 5px rgb(214, 184, 120);/*עושה צל מסביב*/
+    box-shadow: 0px 2px 5px var(--shadow);/*עושה צל מסביב*/
     border-radius: 0px;
 }
 header>figure{
     margin: 1px 100px;
     flex-basis: 0;
     flex-grow: 3;
+}
+.logo{
+    width: 120px;
 }
 header>h1{
     flex-basis: 0;
@@ -60,17 +70,17 @@ nav ul li{
     flex-grow: 1;
     flex-basis: 0;
     text-align: center;
-    background-color: rgb(238, 223, 159);
+    background-color: var(--cream);
 }
 .features ul li{
     flex-grow: 1;
     flex-basis: 0;
     text-align: center;
-    background-color: rgb(158, 94, 34);
+    background-color: var(--brown);
     height: 350px;
 }
 nav a{
-    color: rgb(73, 48, 10);
+    color: var(--brown-dark);
     display: block;
     padding-top: 10px;
     padding-bottom: 10px;
@@ -108,6 +118,7 @@ main{
 .big-link figure{
     flex-grow: 1;
     flex-basis: 0;
+    text-align: center;
 }
 .big-link figure img{
     width: 60% ;
@@ -126,15 +137,10 @@ main{
 }
 .features{
     color: rgb(255, 255, 255);
-    background-color:rgb(158, 94, 42) ;
+    background-color: var(--brown);
     text-align: center;
 }
 
-.big-link figure{
-flex-grow: 1;
-flex-basis: 0;
-text-align: center;
-}
 .big-link>div{
   
     display: flex;
@@ -145,54 +151,34 @@ text-align: center;
 
 footer{
     color: rgb(255, 255, 255);
-    background-color:rgb(158, 94, 42) ;
-    grid-row: 4; 
+    background-color: var(--brown);
+    grid-row: 4;
     grid-column: 1/4;
     text-align: center;
 }
-#book{
-    display: flex;
-    background-color: rgb(238, 223, 159);
-color: dimgray;
-width:200px;
-height: 50px;
-
+.side-link {
+    position: fixed;
+    left: 0px;
+    background-color: var(--cream);
+    color: var(--brown-dark);
+    padding: 22px;
+    height: 100px;
+    width: 150px;
 }
-    .side-link-home {
-        position: fixed;
-        bottom: 400px;
-        left: 0px;
-        background-color: rgb(238, 223, 159);
-        color: rgb(73, 48, 10);
-        padding: 22px;
-        height: 100px;
-        width: 150px;
-    }
-    .side-link-about {
-        position: fixed;
-        bottom: 250px;
-        left: 0px;
-        background-color: rgb(238, 223, 159);
-        color: rgb(73, 48, 10);
-        padding: 22px;
-        height: 100px;
-        width: 150px;
-    }
-    .side-link-contact {
-        position: fixed;
-        bottom: 100px;
-        left: 0px;
-        background-color: rgb(238, 223, 159);
-        color: rgb(73, 48, 10);
-        padding: 22px;
-        height: 100px;
-        width: 150px;
-    }
+.side-link-home {
+    bottom: 400px;
+}
+.side-link-about {
+    bottom: 250px;
+}
+.side-link-contact {
+    bottom: 100px;
+}
     .side-link-icon:hover{
-        transform: scale(1.2,1.2); 
+        transform: scale(1.2,1.2);
     }
     .text-brown{
-     color: rgb(109, 69, 41);
+     color: var(--text-brown);
 }
 .feature-icon{
     height: 150px;
