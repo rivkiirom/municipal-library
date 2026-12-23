@@ -110,47 +110,41 @@
                
 <div class="big-link">
   <fieldset>  <h1 id="s">צור קשר</h1>
-    
-     <ul>
-    <p id="s">
-        <label for="sm">שם :</label>
-        <input type="text" name="name" id="sm">
-    </p>
-    <p id="s">
-        <label for="ph">שם משפחה:</label>
-        <input type="tel" name="phon" id="ph">
-    </p>
-
-    <p id="s">
-    
-        <li id="s">
-            <input type="radio" name="year" id="rd1" value="1" checked>
-            <label for="rd1">ילד</label>
-        </li>
-        <li id="s">
-
-            <input type="radio" name="year" id="rd1" value="2">
-            <label for="rd2">ילדה</label>
-        </li>
-        </p>
-    </ul>
-       <ul id="s">
-            <p id="s">
-            <label for="sm">מייל :</label>
-            <input type="text" name="name" id="sm">
+    <form action="">
+        <p id="s">
+            <label for="first-name">שם פרטי:</label>
+            <input type="text" name="firstName" id="first-name" required>
         </p>
         <p id="s">
-            <label for="sm">טלפון :</label>
-            <input type="text" name="name" id="sm">
+            <label for="last-name">שם משפחה:</label>
+            <input type="text" name="lastName" id="last-name" required>
+        </p>
+        <ul>
+            <li id="s">
+                <input type="radio" name="gender" id="gender-boy" value="boy" checked>
+                <label for="gender-boy">ילד</label>
+            </li>
+            <li id="s">
+                <input type="radio" name="gender" id="gender-girl" value="girl">
+                <label for="gender-girl">ילדה</label>
+            </li>
+        </ul>
+        <p id="s">
+            <label for="email">מייל:</label>
+            <input type="email" name="email" id="email" required>
         </p>
         <p id="s">
-            <label for="sm">כתובת :</label>
-            <input type="text" name="name" id="sm">
+            <label for="phone">טלפון:</label>
+            <input type="tel" name="phone" id="phone" pattern="0[0-9]{8,9}">
         </p>
-      
+        <p id="s">
+            <label for="address">כתובת:</label>
+            <input type="text" name="address" id="address">
+        </p>
+
         <input id="s" type="submit" value="שלח">
         <input id="s" type="reset" value="ביטול">
-     </ul>
+    </form>
 </fieldset>
 <fieldset> <a href="page3.html"><img id="z" src="ספר.jpg" alt=""></a> </fieldset>
 <fieldset id="s">  <h1 id="s">פרטים ליצירת קשר</h1>
