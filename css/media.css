@@ -9,7 +9,8 @@
     footer{/*מעביר שיהיה בשורה השישית*/
         grid-row: 6;
     }
-    nav ul{
+    nav ul,
+    .features ul{
        flex-direction: column;
     }
     .big-link .about-image{
